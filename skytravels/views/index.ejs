@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sky Travels - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  color: #333;
+  line-height: 1.6;
+
+  /* Flexbox to push footer down */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(90deg, #0288d1, #26c6da);
+  color: white;
+  padding: 25px;
+  text-align: center;
+  font-size: 28px;
+  letter-spacing: 2px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+nav {
+  background: #004d66;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+  color: #ffeb3b;
+  transform: scale(1.1);
+}
+
+/* Main should grow to fill space */
+main {
+  flex: 1;
+  padding: 40px;
+  text-align: center;
+}
+
+main h2 {
+  font-size: 32px;
+  color: #0288d1;
+  margin-bottom: 20px;
+}
+
+main p, main ul {
+  font-size: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #e1f5fe;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 10px;
+  width: 250px;
+  transition: 0.3s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+ul li:hover {
+  background: #b3e5fc;
+  transform: translateY(-5px);
+}
+
+/* Footer sticks to bottom */
+footer {
+  background: #0288d1;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
+
+
+</style>
+
+</head>
+<body>
+  <header>Sky Travels</header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <h2>Welcome to Sky Travels!</h2>
+    <p>Your dream journeys await 🌍✈️. Explore the world with us and create memories that last a lifetime.</p>
+  </main>
+
+  <footer>© 2025 Sky Travels</footer>
+</body>
+</html>
